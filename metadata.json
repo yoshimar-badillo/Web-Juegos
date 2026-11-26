@@ -1,0 +1,6 @@
+{
+  "name": "BashBox — Party Arcade Multijugador",
+  "description": "Plataforma web ligera de minijuegos multijugador en tiempo real (2 a 4 jugadores) con salas por código, bots de IA, HTML5 Canvas 2D y soporte para Cloudflare Workers y Durable Objects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
